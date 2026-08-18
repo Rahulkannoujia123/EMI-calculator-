@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-saffron-50: #FFF3E0;
+  --color-saffron-100: #FFE0B2;
+  --color-saffron-200: #FFCC80;
+  --color-saffron-300: #FFB74D;
+  --color-saffron-400: #FFA726;
+  --color-saffron-500: #FF9800;
+  --color-saffron-600: #FB8C00;
+  --color-saffron-700: #F57C00;
+  --color-saffron-800: #EF6C00;
+  --color-saffron-900: #E65100;
+
+  --color-gold-100: #FCF6BA;
+  --color-gold-200: #FBF0B2;
+  --color-gold-300: #F3E5AB;
+  --color-gold-400: #E6CA65;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #AA7C11;
+  --color-gold-700: #8B6508;
+
+  --color-maroon-50: #FCE4EC;
+  --color-maroon-100: #F8BBD0;
+  --color-maroon-500: #800020;
+  --color-maroon-600: #6B001A;
+  --color-maroon-700: #4A0012;
+  --color-maroon-800: #33000C;
+
+  --color-cream-50: #FFFFF5;
+  --color-cream-100: #FFFDF0;
+  --color-cream-200: #FFFDD0;
+  --color-cream-300: #FAF6E3;
+  --color-cream-400: #F5EFCB;
+
+  --color-devotional-dark: #130906;
+  --color-devotional-surface: #1E0E0A;
+  --color-devotional-card: #29140E;
+  --color-devotional-border: #3D1E16;
+}
+
+:root {
+  --background: #FFFDF0;
+  --foreground: #1D130F;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Utilities & Glassmorphism */
+.glass-panel {
+  background: rgba(255, 253, 240, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.25);
+}
+
+.glass-dark {
+  background: rgba(19, 9, 6, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #FFD700 0%, #D4AF37 50%, #FF8C00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.saffron-gradient-text {
+  background: linear-gradient(135deg, #FF9800 0%, #E65100 50%, #800020 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-glow {
+  box-shadow: 0 0 15px rgba(212, 175, 55, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FFFDF0;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E65100;
+}
